@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --ct-color: #5D79AE;
+  --ct-color-dim: #3a4b6b;
+  --t-color: #DE9B35;
+  --t-color-dim: #8f6522;
+
+  --bg-dark: #0f1012;
+  --bg-surface: #18191c;
+  --bg-glass: rgba(24, 25, 28, 0.7);
+  --border-glass: rgba(255, 255, 255, 0.08);
+
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0a0;
+  --text-muted: #606060;
+
+  --success: #4caf50;
+  --danger: #f44336;
+
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.4);
+
+  --radius-sm: 8px;
+  --radius-lg: 16px;
+
+  --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* New tech-focused variables */
+  --ct-blue: #00a8ff;
+  --t-orange: #ff9f43;
+  --panel-bg: rgba(20, 22, 28, 0.95);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Rajdhani', sans-serif;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  width: 100%;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  outline: none;
+}
+
+/* Utility for table-like borders */
+.table-border {
+  border: 1px solid var(--border-color);
+}
+
+.table-cell {
+  border: 1px solid var(--border-color);
+  padding: 0.75rem 1rem;
+}
+
+/* Utilities */
+.text-ct {
+  color: var(--ct-color);
+}
+
+.text-t {
+  color: var(--t-color);
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  #root {
+    padding: 1rem;
+  }
+}
